@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 (2026-12-14)
+
+- Every skill now ends with a worked **Example** (what you ask, what comes back) and a **What it won't do** list, so you know the output and the edges before you install.
+- **Quick mode** for `technical-seo-check`: a 2 to 15 minute snapshot when you just need to know if something is broken.
+- New `scripts/claim_check.py`: opens every linked source in a draft and labels each claim VERIFIED, PARTIAL, UNVERIFIED or NOT CHECKED, and lists numbers with no source. Wired into `marketing-ground-rules`.
+
 ## 0.3.0 (2026-12-12)
 
 - `technical-seo-check` 0.2.0: now a full SEO + AI-readiness audit. Checks in the order engines work, evidence for every finding, bot-wall guard, per-bot edge probes, raw vs rendered, two separate scores with caps, fixes ranked by impact × reach ÷ effort, J-numbered jobs with owners and "done when", a fix prompt for coding agents, and a never-report list.

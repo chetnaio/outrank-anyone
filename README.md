@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/hero.svg" alt="SEO Skills: Keyword plans, briefs, programmatic pages and technical checks that make a decision" width="100%"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/skills-6-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.4.0-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/skills-6-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.5.0-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
 
 <h3 align="center">Keyword plans, briefs, programmatic pages and technical checks that make a decision.</h3>
 <p align="center">Skills that make the call, show the number behind it,<br>and never publish, send or spend without a person.</p>
@@ -34,7 +34,7 @@ npx skills add pengirlchetna/seo-skills
 <p align="center"><a href="skills/programmatic-seo/SKILL.md"><img src="assets/cards/programmatic-seo.svg" width="49%" alt="programmatic-seo: Pages at scale from data you already own: 7 patterns, a fit check and a rollout with kill rules"></a> <a href="skills/technical-seo-check/SKILL.md"><img src="assets/cards/technical-seo-check.svg" width="49%" alt="technical-seo-check: Money pages first, five gates, an AI access grid and a tiered fix list with proof"></a></p>
 
 <details>
-<summary><b>🧮 2 scripts do the maths</b>, plain Python with nothing to install</summary>
+<summary><b>🧮 3 scripts do the maths</b>, plain Python with nothing to install</summary>
 
 <br>
 
@@ -42,6 +42,7 @@ npx skills add pengirlchetna/seo-skills
 |---|---|
 | `scripts/suggest.py` | Free Google autocomplete demand check |
 | `scripts/crawl_check.py` | robots.txt for AI bots, sitemap, titles, canonicals, raw-HTML words, schema |
+| `scripts/claim_check.py` | Opens every linked source in a draft and checks the quote and numbers are really there |
 
 </details>
 
