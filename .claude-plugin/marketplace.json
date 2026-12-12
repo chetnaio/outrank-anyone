@@ -1,0 +1,21 @@
+{
+  "name": "seo-skills",
+  "owner": {
+    "name": "Chetna Sharma"
+  },
+  "description": "SEO Skills by Chetna Sharma: Keyword plans, briefs, programmatic pages and technical checks that make a decision.",
+  "plugins": [
+    {
+      "name": "seo-skills",
+      "source": "./",
+      "description": "SEO Skills by Chetna Sharma: Keyword plans, briefs, programmatic pages and technical checks that make a decision.",
+      "version": "0.4.0",
+      "keywords": [
+        "marketing",
+        "agent-skills",
+        "runable",
+        "seo"
+      ]
+    }
+  ]
+}
