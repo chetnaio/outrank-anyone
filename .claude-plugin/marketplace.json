@@ -1,15 +1,15 @@
 {
-  "name": "seo-skills",
+  "name": "outrank-anyone",
   "owner": {
     "name": "Chetna Sharma"
   },
-  "description": "SEO Skills by Chetna Sharma: Keyword plans, briefs, programmatic pages and technical checks that make a decision.",
+  "description": "Outrank Anyone by Chetna Sharma: Keyword plans, briefs, programmatic pages and technical checks that make a decision.",
   "plugins": [
     {
-      "name": "seo-skills",
+      "name": "outrank-anyone",
       "source": "./",
-      "description": "SEO Skills by Chetna Sharma: Keyword plans, briefs, programmatic pages and technical checks that make a decision.",
-      "version": "0.5.2",
+      "description": "Outrank Anyone by Chetna Sharma: Keyword plans, briefs, programmatic pages and technical checks that make a decision.",
+      "version": "0.5.3",
       "keywords": [
         "marketing",
         "agent-skills",

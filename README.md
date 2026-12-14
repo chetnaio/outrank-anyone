@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/hero.svg" alt="SEO Skills: Keyword plans, briefs, programmatic pages and technical checks that make a decision" width="100%"></p>
+<p align="center"><img src="assets/hero.svg" alt="Outrank Anyone: Keyword plans, briefs, programmatic pages and technical checks that make a decision" width="100%"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/skills-6-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.5.2-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/skills-6-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.5.3-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
 
 <h3 align="center">Keyword plans, briefs, programmatic pages and technical checks that make a decision.</h3>
 <p align="center">Skills that make the call, show the number behind it,<br>and never publish, send or spend without a person.</p>
@@ -12,13 +12,13 @@
 ## ⚡ Install in 10 seconds
 
 ```bash
-npx skills add chetnaio/seo-skills
+npx skills add chetnaio/outrank-anyone
 ```
 
 <table>
-<tr><td>🟣 <b>Runable</b></td><td>Say <i>"install the skills from github.com/chetnaio/seo-skills"</i> in any chat. They're saved to your account and used everywhere.</td></tr>
-<tr><td>🟠 <b>Claude Code</b></td><td><code>/plugin marketplace add chetnaio/seo-skills</code> then <code>/plugin install seo-skills</code></td></tr>
-<tr><td>⚪ <b>Cursor · Codex · Gemini CLI</b></td><td><code>npx skills add chetnaio/seo-skills</code>, or copy a folder from <code>skills/</code></td></tr>
+<tr><td>🟣 <b>Runable</b></td><td>Say <i>"install the skills from github.com/chetnaio/outrank-anyone"</i> in any chat. They're saved to your account and used everywhere.</td></tr>
+<tr><td>🟠 <b>Claude Code</b></td><td><code>/plugin marketplace add chetnaio/outrank-anyone</code> then <code>/plugin install outrank-anyone</code></td></tr>
+<tr><td>⚪ <b>Cursor · Codex · Gemini CLI</b></td><td><code>npx skills add chetnaio/outrank-anyone</code>, or copy a folder from <code>skills/</code></td></tr>
 </table>
 
 > [!TIP]
@@ -99,11 +99,11 @@ The skills work in any agent. On [Runable](https://runable.com) they go further:
 
 ## 🧩 All packs
 
-<table><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/growth-skills"><b>🧩 growth-skills</b></a><br><sub>Everything, 32 skills</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/aeo-skills"><b>🤖 aeo-skills</b></a><br><sub>Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/seo-skills"><b>🗺️ seo-skills</b></a><br><sub>Keyword plans, briefs, programmatic pages and technical checks that make a decision</sub><br><sub><b>← you are here</b></sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/google-ads-skills"><b>🔎 google-ads-skills</b></a><br><sub>Audit, mine search terms, diagnose CPA and build campaigns that can learn</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/meta-ads-skills"><b>📱 meta-ads-skills</b></a><br><sub>Facebook and Instagram ads where the creative does the targeting</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/cro-skills"><b>⚖️ cro-skills</b></a><br><sub>Positioning, landing pages, A/B maths and posts that earn the click</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/gtm-engineering-skills"><b>🧲 gtm-engineering-skills</b></a><br><sub>Signal-based outbound, DMs, tracking, attribution and the stack that moves leads</sub></td></tr></table>
+<table><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/one-person-marketing-team"><b>🧩 one-person-marketing-team</b></a><br><sub>Everything, 32 skills</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/get-cited-by-chatgpt"><b>🤖 get-cited-by-chatgpt</b></a><br><sub>Get named and cited by ChatGPT, Perplexity, Gemini and AI Overviews</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/outrank-anyone"><b>🗺️ outrank-anyone</b></a><br><sub>Keyword plans, briefs, programmatic pages and technical checks that make a decision</sub><br><sub><b>← you are here</b></sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/google-ads-autopilot"><b>🔎 google-ads-autopilot</b></a><br><sub>Audit, mine search terms, diagnose CPA and build campaigns that can learn</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/meta-ads-autopilot"><b>📱 meta-ads-autopilot</b></a><br><sub>Facebook and Instagram ads where the creative does the targeting</sub></td><td align="center" width="33%"><a href="https://github.com/chetnaio/fix-my-landing-page"><b>⚖️ fix-my-landing-page</b></a><br><sub>Positioning, landing pages, A/B maths and posts that earn the click</sub></td></tr><tr><td align="center" width="33%"><a href="https://github.com/chetnaio/pipeline-on-autopilot"><b>🧲 pipeline-on-autopilot</b></a><br><sub>Signal-based outbound, DMs, tracking, attribution and the stack that moves leads</sub></td></tr></table>
 
 ## 🔄 Updating
 
-This pack is built from [growth-skills](https://github.com/chetnaio/growth-skills), so changes land there first. I use these on real work every week. When one gets something wrong, I fix it, bump its `version`, add a changelog line and commit as `skill-name: what changed`. ⭐ Star or watch to get updates.
+This pack is built from [one-person-marketing-team](https://github.com/chetnaio/one-person-marketing-team), so changes land there first. I use these on real work every week. When one gets something wrong, I fix it, bump its `version`, add a changelog line and commit as `skill-name: what changed`. ⭐ Star or watch to get updates.
 
 <br>
 

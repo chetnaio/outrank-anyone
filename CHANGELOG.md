@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.3 (2026-12-14)
+
+- Renamed from seo-skills to outrank-anyone. Old links and install commands redirect.
+
 ## 0.5.2 (2026-12-14)
 
 - GitHub account renamed to chetnaio: install commands and links point to github.com/chetnaio.
@@ -22,4 +26,4 @@
 
 ## 0.2.0 (2026-11-21)
 
-First release of SEO Skills: 6 skills, 2 scripts.
+First release of Outrank Anyone: 6 skills, 2 scripts.
