@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0 (2026-12-15)
+
+- New skill `local-seo-grid`: Google Maps rank grid, competitor gaps per point and the 5 fixes, with `scripts/geo_grid.py`.
+
 ## 0.5.3 (2026-12-14)
 
 - Renamed from seo-skills to outrank-anyone. Old links and install commands redirect.
