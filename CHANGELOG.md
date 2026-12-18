@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.1 (2026-12-18)
+
+- `technical-seo-check` flags robots.txt rules that block ad review bots (OAI-AdsBot for ChatGPT ads, AdsBot-Google).
+
 ## 0.6.0 (2026-12-15)
 
 - New skill `local-seo-grid`: Google Maps rank grid, competitor gaps per point and the 5 fixes, with `scripts/geo_grid.py`.
