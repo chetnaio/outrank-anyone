@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.4 (2026-12-23)
+
+- Ground rules: disclose AI-made people in ads under New York's law and California's, which starts 1 January 2027.
+
 ## 0.6.3 (2026-12-22)
 
 - Ground rules: check Pennsylvania’s AI-ad disclosure rule before shipping synthetic creative.
